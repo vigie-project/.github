@@ -119,8 +119,8 @@ The ticket must say where the work stands without anyone asking.
 Commands (the ids of the Status options **change** whenever the field is edited: always read them again before writing):
 
 ```bash
-gh project field-list 1 --owner vigie-project --format json
-gh project item-list 1 --owner vigie-project --limit 100 --format json
+gh project field-list 2 --owner vigie-project --format json
+gh project item-list 2 --owner vigie-project --limit 100 --format json
 gh project item-edit --id <item> --project-id <project-id> --field-id <status> --single-select-option-id <option>
 gh issue comment <number> --body "..."
 ```
