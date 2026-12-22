@@ -1,0 +1,112 @@
+[
+  {
+    "name": "module:core",
+    "color": "1d76db",
+    "description": "Module core"
+  },
+  {
+    "name": "module:services",
+    "color": "1d76db",
+    "description": "Module services"
+  },
+  {
+    "name": "module:scheduler",
+    "color": "1d76db",
+    "description": "Module scheduler"
+  },
+  {
+    "name": "module:database",
+    "color": "1d76db",
+    "description": "Module database"
+  },
+  {
+    "name": "module:storage",
+    "color": "1d76db",
+    "description": "Module storage"
+  },
+  {
+    "name": "module:logs",
+    "color": "1d76db",
+    "description": "Module logs"
+  },
+  {
+    "name": "module:proxy",
+    "color": "1d76db",
+    "description": "Module proxy"
+  },
+  {
+    "name": "module:ops",
+    "color": "1d76db",
+    "description": "Module ops"
+  },
+  {
+    "name": "module:alerts",
+    "color": "1d76db",
+    "description": "Module alerts"
+  },
+  {
+    "name": "module:mcp",
+    "color": "1d76db",
+    "description": "Module mcp"
+  },
+  {
+    "name": "module:cli",
+    "color": "1d76db",
+    "description": "Module cli"
+  },
+  {
+    "name": "module:marketplace",
+    "color": "1d76db",
+    "description": "Module marketplace"
+  },
+  {
+    "name": "module:fleet",
+    "color": "1d76db",
+    "description": "Module fleet"
+  },
+  {
+    "name": "module:organizations",
+    "color": "1d76db",
+    "description": "Module organizations"
+  },
+  {
+    "name": "module:demo",
+    "color": "1d76db",
+    "description": "Module demo"
+  },
+  {
+    "name": "module:licensing",
+    "color": "1d76db",
+    "description": "Module licensing"
+  },
+  {
+    "name": "bug",
+    "color": "d73a4a",
+    "description": "Something does not behave as specified"
+  },
+  {
+    "name": "spec",
+    "color": "5319e7",
+    "description": "Changes a spec or a requirement"
+  },
+  {
+    "name": "tests",
+    "color": "0e8a16",
+    "description": "Tests only"
+  },
+  {
+    "name": "security",
+    "color": "b60205",
+    "description": "Touches a non-negotiable security rule"
+  },
+  {
+    "name": "docs",
+    "color": "0075ca",
+    "description": "Documentation or decision journal"
+  },
+  {
+    "name": "good first issue",
+    "color": "7057ff",
+    "description": "Good for newcomers"
+  }
+]

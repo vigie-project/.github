@@ -1,0 +1,33 @@
+# Reusable workflow: checks the specs of the calling repository, when it has any.
+# Call it with:  uses: vigie-project/.github/.github/workflows/spec-check.yml@main
+name: spec-check
+
+on:
+  workflow_call:
+    inputs:
+      tests-path:
+        description: "Folder of the tests (adds --tests). Empty: specs only."
+        type: string
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  spec-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the specs
+        env:
+          TESTS_PATH: ${{ inputs.tests-path }}
+        run: |
+          if [ ! -f tools/spec_coverage.py ] || [ ! -d docs/specs ]; then
+            echo "No specs in this repository: nothing to check."
+            exit 0
+          fi
+          if [ -n "$TESTS_PATH" ]; then
+            python3 -I tools/spec_coverage.py docs/specs --tests "$TESTS_PATH"
+          else
+            python3 -I tools/spec_coverage.py docs/specs
+          fi
