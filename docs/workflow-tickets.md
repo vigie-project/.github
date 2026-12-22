@@ -134,7 +134,7 @@ In this order, fixing what fails (the defect may be in the code or in the test):
 1. `python3 -I tools/spec_coverage.py docs/specs` (and `--tests <folder>` once tests exist).
 2. Lint, format and typecheck of the side touched, then the build and the tests concerned.
 
-The tooling of step 2 (Go: format, `go vet`, linter, tests; front: oxlint, dprint, type check, component tests; a pre-commit and pre-push hook runner) is **not chosen yet**. Until it is, only step 1 runs and the PR says which checks were not run. When a tool is chosen, write it in the decisions journal and list its commands here.
+The tooling of step 2 is chosen (journal of `vigie-core`): `npx dprint check` (format), `cd web && npm run lint && npm test` (oxlint with the house rules, rule tests), `golangci-lint run ./...` and `go test ./...` once there is Go code, and `vue-tsc` for a Vue front. The `lefthook` hooks run the same checks. A check that does not apply yet (no Go code, no front app) is written as not run in the PR.
 
 Rules for these runs:
 
